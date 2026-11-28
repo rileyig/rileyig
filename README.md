@@ -1,3 +1,9 @@
+16yo furry programmer :3
+
+## contact
+https://fem.bio/
+@riley.fur on discord
+@wruffer on telegram
 
 ## stats
 
